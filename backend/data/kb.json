@@ -1,0 +1,62 @@
+[
+  {
+    "id": "kb-001",
+    "title": "Billing Adjustment Policy",
+    "content": "Agents may offer a one-time billing adjustment for duplicate charges within 30 days of invoice date. Verify customer identity, review ledger details, and explain adjustment timeline of 3-5 business days.",
+    "category": "billing"
+  },
+  {
+    "id": "kb-002",
+    "title": "Retention Save Playbook",
+    "content": "If a customer mentions cancellation, lead with empathy, acknowledge frustration, and present two concrete retention options. Offer temporary discount only after checking tenure and account standing.",
+    "category": "retention"
+  },
+  {
+    "id": "kb-003",
+    "title": "Router Troubleshooting Flow",
+    "content": "Guide customer through reboot, cable check, firmware version, and speed test steps. If packet loss persists after reboot and firmware update, schedule network diagnostics escalation.",
+    "category": "technical"
+  },
+  {
+    "id": "kb-004",
+    "title": "Identity Verification Standards",
+    "content": "Before account-specific actions, verify full name, postal code, and one secure factor such as last invoice amount. Never disclose full payment card numbers on calls.",
+    "category": "compliance"
+  },
+  {
+    "id": "kb-005",
+    "title": "Refund Eligibility Rules",
+    "content": "Refunds are approved for service outages longer than 24 hours, duplicate billing, and fulfillment errors. Inform customer that approved refunds post in 5-7 business days.",
+    "category": "billing"
+  },
+  {
+    "id": "kb-006",
+    "title": "Escalation Matrix",
+    "content": "Escalate to Tier 2 when repeated troubleshooting fails twice in one call or customer requests supervisor due to unresolved technical impact. Document all steps taken before handoff.",
+    "category": "operations"
+  },
+  {
+    "id": "kb-007",
+    "title": "Empathy and Tone Guide",
+    "content": "Use ownership phrases such as 'I will take care of this now' and avoid passive language. Summarize progress every 60 seconds to reduce perceived silence and anxiety.",
+    "category": "quality"
+  },
+  {
+    "id": "kb-008",
+    "title": "International Roaming Coverage",
+    "content": "Premium plans include roaming in 35 countries. Standard plans require travel pass add-on. Agents should confirm destination, duration, and expected data usage before upsell.",
+    "category": "plans"
+  },
+  {
+    "id": "kb-009",
+    "title": "Call Closing Checklist",
+    "content": "Before ending call, recap issue, confirm final resolution, provide ticket reference, and state follow-up window. Ask customer if there are any additional questions.",
+    "category": "quality"
+  },
+  {
+    "id": "kb-010",
+    "title": "High-Risk Customer Signals",
+    "content": "Keywords like 'cancel now', 'unacceptable', and 'complaint' indicate elevated churn risk. Trigger retention workflow and supervisor notification if sentiment remains negative.",
+    "category": "risk"
+  }
+]

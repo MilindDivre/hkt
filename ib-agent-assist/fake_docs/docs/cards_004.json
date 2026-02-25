@@ -1,0 +1,11 @@
+{
+  "doc_id": "cards_004",
+  "title": "Card fraud claim timeline",
+  "doc_type": "faq",
+  "product": "wealth",
+  "region": "US",
+  "risk_level": "high",
+  "last_updated": "2025-03-29",
+  "source": "kb:cards:004",
+  "text": "This fictional guidance covers card fraud claim timeline for wealth operations in the US region.\n\nAgents should first authenticate the caller and confirm permitted disclosure boundaries before sharing account-specific context.\n\nMarkets Support coordinates first-line handling while Prime Wealth Desk validates policy exceptions and audit notes.\n\nFor cards scenarios, capture timeline details, transaction references, and customer intent in a structured case note.\n\nIf risk signals are elevated, pause irreversible actions, trigger supervisor review, and apply a temporary hold where policy allows.\n\nAlways present expected timelines, next checkpoints, and customer-safe language that avoids legal over-promising.\n\nWhen escalation is required, include prior verification steps and attach only minimum necessary PII under compliance controls.\n\nConclude by confirming callback path, documenting consent statements, and tagging the case for quality monitoring.\n\nUse the Markets Support script wording to acknowledge urgency, then restate the request with neutral language and avoid assumptions about liability.\n\nRecord whether this issue is first contact or repeat contact, and identify any prior ticket IDs before opening new workflow actions.\n\nFor callbacks, disclose only queue expectations and do not provide private balance, card, or account values until identity checks complete.\n\nIf customers challenge policy outcomes, provide complaint options, internal escalation path, and expected service-level windows.\n\nCoordinate with Prime Wealth Desk for any exception that crosses cross-border transfer, sanctions, or unusual trading behavior flags.\n\nAdd a short recap in plain language: what was requested, what was completed now, and what remains pending with target timing.\n\nWhen notes include personal data, mask nonessential fields and keep only minimum details needed for downstream review teams.\n\nBefore closing the interaction, verify the best channel for updates and remind customers that official confirmations are sent securely."
+}

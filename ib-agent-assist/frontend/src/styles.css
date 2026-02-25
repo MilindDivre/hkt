@@ -1,0 +1,260 @@
+:root {
+  --bg: #0b1018;
+  --bg-2: #111a28;
+  --panel: rgba(16, 24, 37, 0.86);
+  --text: #e5edf8;
+  --muted: #95a7be;
+  --accent: #4dd4ac;
+  --accent-2: #5ec8ff;
+  --border: rgba(134, 164, 201, 0.22);
+  --shadow: 0 14px 38px rgba(0, 0, 0, 0.36);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", "IBM Plex Sans", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 10% 10%, rgba(77, 212, 172, 0.18), transparent 35%),
+    radial-gradient(circle at 90% 0%, rgba(94, 200, 255, 0.18), transparent 30%),
+    linear-gradient(145deg, var(--bg), var(--bg-2));
+}
+
+.app-shell {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.hero p {
+  margin: 6px 0 18px;
+  color: var(--muted);
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: var(--shadow);
+  min-height: 540px;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+h3 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.status-pill,
+.score-pill {
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.72rem;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.status-ready,
+.status-open {
+  color: #67f5c7;
+}
+
+.status-warning,
+.status-error,
+.status-closed {
+  color: #ff8f8f;
+}
+
+.filters-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+select,
+.input-box {
+  background: rgba(7, 12, 20, 0.84);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.input-box {
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+}
+
+.btn-primary {
+  margin-top: 10px;
+  width: 100%;
+  border: 0;
+  color: #06241f;
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: 600;
+  background: linear-gradient(120deg, var(--accent), var(--accent-2));
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+}
+
+.final-list,
+.evidence-list {
+  margin-top: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.final-item,
+.card,
+.stream-box,
+.checkpoint {
+  background: rgba(7, 12, 20, 0.84);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tags {
+  margin-top: 8px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tags span,
+.source {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.meta-row {
+  margin-top: 8px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.rank-pill {
+  border-radius: 999px;
+  font-size: 0.68rem;
+  padding: 3px 8px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.rank-high {
+  color: #70f6cb;
+  border-color: rgba(112, 246, 203, 0.5);
+}
+
+.rank-med {
+  color: #9ad8ff;
+  border-color: rgba(154, 216, 255, 0.5);
+}
+
+.rank-low {
+  color: #ffb288;
+  border-color: rgba(255, 178, 136, 0.5);
+}
+
+.stream-box {
+  min-height: 150px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.checkpoint {
+  line-height: 1.45;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.small {
+  font-size: 0.85rem;
+}
+
+.tiny {
+  font-size: 0.76rem;
+}
+
+.fade-in {
+  animation: fadeIn 260ms ease;
+}
+
+.lift {
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+
+.lift:hover {
+  transform: translateY(-2px);
+  border-color: rgba(94, 200, 255, 0.44);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1180px) {
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    min-height: auto;
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "default": {
+    "name": "Jordan Mitchell",
+    "segment": "SMB",
+    "plan": "Pro Connect",
+    "tenure_months": 26,
+    "open_tickets": 1,
+    "nps_last": 7,
+    "risk_flag": "medium",
+    "preferred_channel": "voice",
+    "notes": "Interested in renewal discount. Mentioned intermittent outages this week."
+  },
+  "CUST-1001": {
+    "name": "Avery Thompson",
+    "segment": "Enterprise",
+    "plan": "Enterprise Plus",
+    "tenure_months": 41,
+    "open_tickets": 2,
+    "nps_last": 5,
+    "risk_flag": "high",
+    "preferred_channel": "voice",
+    "notes": "Escalation requested if outage repeats. Has procurement review next month."
+  }
+}
